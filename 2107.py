@@ -6,7 +6,7 @@ if year % 4 ==0:
 else:
     print ("entered year is not a leap year")    
 
-## creating  calculator using nested loop
+## creating  calculator using nested statements
 
 num1 = int(input("enter a first number"))
 num2 = int(input("enter a second number"))
